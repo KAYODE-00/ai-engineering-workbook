@@ -1,5 +1,29 @@
 git add src\components\work.tsx
-$env:GIT_COMMITTER_DATE="2026-01-08T12:00:00"
-git commit --date="2026-01-08T12:00:00" -m "Add PDF upload support for extraction (/extract-pdf)"
+$env:GIT_COMMITTER_DATE="2026-02-02T12:00:00"
+git commit --date="2026-02-02T12:00:00" -m "initial commit"
+git push origin main
+Remove-Item env:GIT_COMMITTER_DATE
+
+
+
+echo "# docspilot" >> README.md
+git init
+git add .
+$env:GIT_COMMITTER_DATE="2026-02-02T12:00:00"
+git commit --date="2026-02-02T12:00:00" -m "initial commit"
+
+
+
+git branch -M main
+git remote add origin https://github.com/KAYODE-00/ai-writing-studio.git
+git push -u origin main
+Remove-Item env:GIT_COMMITTER_DATE
+
+
+
+
+git add .
+$env:GIT_COMMITTER_DATE="2025-10-05T12:00:00"
+git commit --date="2025-10-05T12:00:00" -m "initial commit"
 git push origin main
 Remove-Item env:GIT_COMMITTER_DATE
